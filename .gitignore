@@ -1,2 +1,22 @@
-.venv
-crew/.gitignore
+# Environment variables (Sensitive)
+.env
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Agent outputs
+*.txt
+*.md
+!README.md
+!requirements.txt
